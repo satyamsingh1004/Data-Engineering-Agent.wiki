@@ -29,3 +29,8 @@ For example, you could prompt the agent:
 
 "Create a data vault model for the 'tlc_green_trips_2022' table. Define hubs for trip, vendor, and location. Then, create the link and satellite tables to connect them."
 
+3. Scale Your Operations with Bulk Actions
+A powerful use of the data engineering agent is to scale pipeline generation or modification using previously acquired context and knowledge. Using the API and CLI, you can apply a common template or set of instructions across dozens or even hundreds of pipelines simultaneously. This helps scaleing your team's output and is ideal for standardizing processes across teams/projects or deploying similar pipelines for various use cases.
+
+
+
