@@ -32,5 +32,9 @@ For example, you could prompt the agent:
 3. Scale Your Operations with Bulk Actions
 A powerful use of the data engineering agent is to scale pipeline generation or modification using previously acquired context and knowledge. Using the API and CLI, you can apply a common template or set of instructions across dozens or even hundreds of pipelines simultaneously. This helps scaleing your team's output and is ideal for standardizing processes across teams/projects or deploying similar pipelines for various use cases.
 
+How it works: Context is Key
+This allows it to generate code that is not only syntactically correct but also aligned with your organization's specific needs and best practices.
+
+<img width="1140" height="460" alt="image" src="https://github.com/user-attachments/assets/877a68d9-7f23-435c-bc7f-89ccc35b3a79" />
 
 
