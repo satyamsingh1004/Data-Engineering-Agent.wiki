@@ -37,4 +37,13 @@ This allows it to generate code that is not only syntactically correct but also 
 
 <img width="1140" height="460" alt="image" src="https://github.com/user-attachments/assets/877a68d9-7f23-435c-bc7f-89ccc35b3a79" />
 
+Hierarchical context
+Continuous learning: The agents don't just follow instructions; they learn from user interactions and previously developed pipelines. 
+Agent knowledge gets continually enhanced over time as they work in your environment.
+
+You can directly influence this by providing the agent with custom instruction files.
+
+<img width="1134" height="568" alt="image" src="https://github.com/user-attachments/assets/321b2a4d-75f4-41da-bb79-0a9d1077216b" />
+
+
 
