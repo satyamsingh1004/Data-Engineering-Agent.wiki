@@ -45,5 +45,7 @@ You can directly influence this by providing the agent with custom instruction f
 
 <img width="1134" height="568" alt="image" src="https://github.com/user-attachments/assets/321b2a4d-75f4-41da-bb79-0a9d1077216b" />
 
+Reference: https://cloud.google.com/blog/products/data-analytics/a-closer-look-at-bigquery-data-engineering-agent
+
 
 
